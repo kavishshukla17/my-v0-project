@@ -1,2 +1,2 @@
 
-https://kavish-portfolio-three.vercel.app/#about
+https://kavish-portfolio-three.vercel.app/
